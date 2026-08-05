@@ -4,8 +4,16 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>KR | Kelvin Rose — Security Engineer</title>
-<meta name="description" content="Kelvin Rose — Cybersecurity portfolio. SIEM engineering, SOAR automation, offensive security, homelab.">
+<title>KR | Kelvin Rose — Cybersecurity & AI Risk</title>
+<meta name="description" content="Kelvin Rose — Cybersecurity analyst specializing in SWIFT CSCF assessments, SIEM/XDR detection engineering, and AI risk governance. GRC, framework crosswalks, and hands-on security builds.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Kelvin Rose | Cybersecurity & AI Risk">
+<meta property="og:description" content="Cybersecurity analyst specializing in SWIFT CSCF assessments, SIEM/XDR detection engineering, and AI risk governance.">
+<meta property="og:url" content="https://www.kelvinsrose.com">
+<meta property="og:image" content="https://www.kelvinsrose.com/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Kelvin Rose | Cybersecurity & AI Risk">
+<meta name="twitter:description" content="Cybersecurity analyst specializing in SWIFT CSCF assessments, SIEM/XDR detection engineering, and AI risk governance.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Mono:wght@300;400;500&display=swap" rel="stylesheet">
@@ -259,54 +267,6 @@ nav.scrolled{background:rgba(8,8,8,.93);border-color:var(--border);backdrop-filt
 .timeline-desc{font-family:var(--font-serif);font-size:.95rem;font-weight:300;line-height:1.8;color:var(--muted);max-width:560px;}
 .timeline-tag{display:inline-block;font-size:.48rem;letter-spacing:2px;text-transform:uppercase;padding:3px 9px;border:1px solid rgba(61,255,122,.22);color:var(--green);margin-top:10px;margin-right:5px;}
 
-/* ══ TRADING BOT FEATURED ══ */
-.bot-section{padding:100px 56px;border-top:1px solid var(--border);position:relative;overflow:hidden;}
-.bot-inner{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--border);border:1px solid var(--border);margin-top:60px;}
-.bot-left{background:var(--bg2);padding:52px;display:flex;flex-direction:column;gap:0;position:relative;overflow:hidden;}
-.bot-left::before{content:'';position:absolute;top:-60px;left:-60px;width:300px;height:300px;border-radius:50%;background:radial-gradient(circle,rgba(61,255,122,.06) 0%,transparent 70%);pointer-events:none;}
-.bot-live-badge{display:inline-flex;align-items:center;gap:7px;font-size:.5rem;letter-spacing:3px;text-transform:uppercase;color:var(--green);border:1px solid rgba(61,255,122,.25);padding:5px 12px;background:var(--green-subtle);align-self:flex-start;margin-bottom:28px;}
-.bot-title{font-family:var(--font-serif);font-size:clamp(2rem,3.5vw,3.2rem);font-weight:300;line-height:1.05;color:var(--white);letter-spacing:-1px;margin-bottom:20px;}
-.bot-title em{font-style:italic;color:var(--green);}
-.bot-desc{font-family:var(--font-serif);font-size:1rem;font-weight:300;line-height:1.82;color:var(--muted);margin-bottom:32px;}
-.bot-stack{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:36px;}
-.bot-stack-tag{font-size:.5rem;letter-spacing:2px;text-transform:uppercase;padding:4px 10px;border:1px solid rgba(61,255,122,.25);color:var(--green);}
-.bot-links{display:flex;gap:18px;flex-wrap:wrap;}
-.bot-link{display:inline-flex;align-items:center;gap:7px;font-size:.58rem;letter-spacing:3px;text-transform:uppercase;color:var(--green);text-decoration:none;border-bottom:1px solid transparent;padding-bottom:2px;transition:gap .3s,border-color .3s;}
-.bot-link:hover{gap:13px;border-color:var(--green);}
-.bot-link.secondary{color:var(--muted);}
-.bot-link.secondary:hover{color:var(--white);border-color:var(--white);}
-
-/* right panel — fake dashboard */
-.bot-right{background:var(--bg);padding:0;display:flex;flex-direction:column;overflow:hidden;}
-.bot-dashboard-bar{background:#0a140a;padding:10px 20px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid rgba(61,255,122,.1);}
-.bot-dashboard-title{font-size:.52rem;letter-spacing:3px;text-transform:uppercase;color:rgba(61,255,122,.5);}
-.bot-dashboard-status{display:flex;align-items:center;gap:6px;font-size:.5rem;letter-spacing:2px;text-transform:uppercase;color:var(--green);}
-.bot-dashboard-body{padding:24px;flex:1;display:flex;flex-direction:column;gap:16px;}
-
-/* mini stat row */
-.bot-stats-row{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--border);}
-.bot-stat{background:var(--bg2);padding:16px 14px;}
-.bot-stat-label{font-size:.48rem;letter-spacing:2px;text-transform:uppercase;color:var(--muted);margin-bottom:5px;}
-.bot-stat-value{font-family:var(--font-serif);font-size:1.5rem;font-weight:300;color:var(--white);line-height:1;}
-.bot-stat-value.up{color:var(--green);}
-.bot-stat-value.down{color:#ff5555;}
-
-/* fake sparkline chart */
-.bot-chart{flex:1;position:relative;min-height:140px;}
-.bot-chart svg{width:100%;height:100%;}
-.chart-line{fill:none;stroke:var(--green);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;}
-.chart-area{fill:url(#chartGrad);opacity:.15;}
-.chart-dot{fill:var(--green);}
-.chart-grid-line{stroke:rgba(240,237,232,.04);stroke-width:1;}
-
-/* activity log */
-.bot-log{border-top:1px solid var(--border);padding:14px 24px;display:flex;flex-direction:column;gap:6px;max-height:130px;overflow:hidden;}
-.bot-log-item{display:flex;align-items:center;gap:10px;font-size:.5rem;letter-spacing:1px;color:var(--muted);}
-.bot-log-time{color:rgba(61,255,122,.4);flex-shrink:0;font-size:.46rem;}
-.bot-log-action{color:var(--white);}
-.bot-log-ticker{color:var(--green);font-weight:500;}
-.bot-log-price{color:var(--muted);margin-left:auto;}
-
 /* ══ PROJECTS ══ */
 .projects-section{padding:100px 56px;border-top:1px solid var(--border);}
 .projects-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1px;background:var(--border);border:1px solid var(--border);margin-top:60px;}
@@ -369,14 +329,6 @@ nav.scrolled{background:rgba(8,8,8,.93);border-color:var(--border);backdrop-filt
 .cert-badge.progress{background:rgba(240,237,232,.03);color:var(--muted);border:1px solid var(--border);}
 
 /* ══ TESTIMONIALS ══ */
-.testimonials-section{padding:100px 56px;border-top:1px solid var(--border);}
-.testimonials-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1px;background:var(--border);border:1px solid var(--border);margin-top:60px;}
-.testimonial-card{background:var(--bg);padding:42px;transition:background .3s,box-shadow .4s;}
-.testimonial-card:hover{background:var(--bg2);box-shadow:inset 0 0 30px rgba(61,255,122,.03);}
-.testimonial-quote{font-family:var(--font-serif);font-style:italic;font-size:1.12rem;font-weight:300;line-height:1.82;color:var(--white);margin-bottom:26px;position:relative;padding-left:20px;}
-.testimonial-quote::before{content:'"';position:absolute;left:0;top:-4px;font-size:2rem;color:var(--green);font-style:normal;line-height:1;}
-.testimonial-author{font-size:.58rem;letter-spacing:3px;text-transform:uppercase;color:var(--muted);}
-.testimonial-role{font-size:.52rem;letter-spacing:2px;text-transform:uppercase;color:var(--green);margin-top:3px;}
 
 /* ══ CONTACT ══ */
 .contact-section{padding:140px 56px;border-top:1px solid var(--border);display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:start;position:relative;overflow:hidden;}
@@ -439,11 +391,11 @@ footer{padding:28px 56px 56px;border-top:1px solid var(--border);display:flex;ju
   .hero{padding:0 22px 80px;}
   .hero-bottom{flex-direction:column;align-items:flex-start;gap:22px;}
   .hero-scroll{display:none;}
-  .about-section,.diagram-section,.timeline-section,.bot-section,.projects-section,.ctf-section,.blog-section,.certs-section,.testimonials-section,.contact-section{padding:72px 22px;}
+  .about-section,.diagram-section,.timeline-section,.projects-section,.ctf-section,.blog-section,.certs-section,.contact-section{padding:72px 22px;}
   .about-section,.contact-section{grid-template-columns:1fr;gap:50px;}
   .about-left{grid-template-columns:1fr;}
   .avatar-wrap{flex-direction:row;align-items:center;margin-top:20px;}
-  .projects-grid,.certs-row,.testimonials-grid,.ctf-grid,.blog-grid,.diagram-grid,.bot-inner{grid-template-columns:1fr;}
+  .projects-grid,.certs-row,.ctf-grid,.blog-grid,.diagram-grid{grid-template-columns:1fr;}
   .project-card{padding:28px;}
   footer{padding:22px 22px 50px;flex-direction:column;text-align:center;}
   #threat-ticker{display:none;}
@@ -469,7 +421,7 @@ footer{padding:28px 56px 56px;border-top:1px solid var(--border);display:flex;ju
 <div id="toast"><p class="toast-text">Press <span>`</span> to open terminal</p></div>
 
 <!-- TERMINAL -->
-<div id="terminal-overlay">
+<div id="terminal-overlay" role="dialog" aria-modal="true" aria-label="Portfolio terminal">
   <div class="terminal-window">
     <div class="terminal-bar">
       <div class="terminal-bar-dots">
@@ -478,7 +430,7 @@ footer{padding:28px 56px 56px;border-top:1px solid var(--border);display:flex;ju
         <div class="terminal-bar-dot t-green-dot"></div>
       </div>
       <div class="terminal-bar-title">kelvin@portfolio ~ $</div>
-      <button class="terminal-close" onclick="closeTerminal()">✕</button>
+      <button class="terminal-close" onclick="closeTerminal()" aria-label="Close terminal">✕</button>
     </div>
     <div class="terminal-body">
       <div class="terminal-output" id="terminal-output">
@@ -489,7 +441,7 @@ footer{padding:28px 56px 56px;border-top:1px solid var(--border);display:flex;ju
       </div>
       <div class="terminal-input-row">
         <span class="terminal-prompt">kelvin@portfolio:~$&nbsp;</span>
-        <input id="terminal-input" type="text" autocomplete="off" spellcheck="false" placeholder="type a command...">
+        <input id="terminal-input" type="text" autocomplete="off" spellcheck="false" placeholder="type a command..." aria-label="Terminal command input">
       </div>
     </div>
     <p style="font-size:.52rem;letter-spacing:2px;color:rgba(61,255,122,.28);text-align:center;padding:9px;text-transform:uppercase;">Press <span style="color:var(--green)">`</span> or <span style="color:var(--green)">ESC</span> to close</p>
@@ -497,14 +449,15 @@ footer{padding:28px 56px 56px;border-top:1px solid var(--border);display:flex;ju
 </div>
 
 <!-- MOBILE MENU -->
-<div class="mobile-menu" id="mobile-menu">
+<div class="mobile-menu" id="mobile-menu" role="dialog" aria-modal="true" aria-label="Mobile navigation">
   <a href="#about" onclick="closeMobileMenu()">About</a>
-  <a href="#bot" onclick="closeMobileMenu()">Trading Bot</a>
   <a href="#projects" onclick="closeMobileMenu()">Work</a>
+  <a href="#grc" onclick="closeMobileMenu()">GRC</a>
   <a href="#timeline" onclick="closeMobileMenu()">Journey</a>
   <a href="#ctf" onclick="closeMobileMenu()">CTF</a>
   <a href="#certs" onclick="closeMobileMenu()">Certs</a>
   <a href="#contact" onclick="closeMobileMenu()">Contact</a>
+  <a href="resume/resume.html">Resume ↗</a>
   <a href="https://github.com/Kelv542" target="_blank">GitHub ↗</a>
 </div>
 
@@ -525,18 +478,19 @@ footer{padding:28px 56px 56px;border-top:1px solid var(--border);display:flex;ju
   </a>
   <div class="nav-center">
     <a href="#about" data-section="about">About</a>
-    <a href="#bot" data-section="bot">Bot</a>
     <a href="#projects" data-section="projects">Work</a>
+    <a href="#grc" data-section="grc">GRC</a>
     <a href="#timeline" data-section="timeline">Journey</a>
     <a href="#ctf" data-section="ctf">CTF</a>
     <a href="#certs" data-section="certs">Certs</a>
     <a href="#contact" data-section="contact">Contact</a>
+    <a href="resume/resume.html" class="nav-cta">Resume ↗</a>
     <a href="https://github.com/Kelv542" target="_blank" class="nav-cta">GitHub ↗</a>
   </div>
   <div class="nav-right">
-    <div class="status-badge"><div class="status-dot"></div>ECS Fin · Analyst</div>
-    <button class="theme-toggle" id="theme-toggle">☀</button>
-    <a href="#home" class="logo-wrap">
+    <div class="status-badge"><div class="status-dot" aria-hidden="true"></div>ECS Fin · Analyst</div>
+    <button class="theme-toggle" id="theme-toggle" aria-label="Toggle light and dark theme">☀</button>
+    <a href="#home" class="logo-wrap" aria-label="Back to top">
       <svg class="logo-svg" viewBox="0 0 80 80" fill="none">
         <text x="3" y="46" font-family="'Cormorant Garamond',serif" font-size="40" font-weight="300" class="l">K</text>
         <text x="37" y="46" font-family="'Cormorant Garamond',serif" font-size="40" font-weight="300" class="l">R</text>
@@ -552,7 +506,7 @@ footer{padding:28px 56px 56px;border-top:1px solid var(--border);display:flex;ju
         <path d="M40 75 Q45 73 46 76" class="rl" stroke-width="0.7"/>
       </svg>
     </a>
-    <button class="hamburger" id="hamburger" onclick="toggleMobileMenu()">
+    <button class="hamburger" id="hamburger" onclick="toggleMobileMenu()" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-menu">
       <span></span><span></span><span></span>
     </button>
   </div>
@@ -560,14 +514,14 @@ footer{padding:28px 56px 56px;border-top:1px solid var(--border);display:flex;ju
 
 <!-- HERO -->
 <section class="hero" id="home">
-  <p class="hero-eyebrow">Cybersecurity Analyst · SIEM/XDR · SOC Operations</p>
+  <p class="hero-eyebrow">Cybersecurity Analyst · SWIFT CSCF · AI Risk Governance</p>
   <h1 class="hero-title">Kelvin<br><em>Rose</em></h1>
   <div class="hero-divider"></div>
   <div class="hero-bottom">
-    <p class="hero-sub">Cybersecurity analyst at ECS Fin. I monitor threats, triage alerts, and build detection infrastructure — in production and in the lab.</p>
+    <p class="hero-sub">Cybersecurity analyst at ECS Fin. I assess SWIFT CSCF controls for tier-1 banks, monitor threats through Wazuh SIEM/XDR, and build — then govern — my own AI systems.</p>
     <div class="hero-actions">
       <a href="#projects" class="btn-outline">View Work</a>
-      <a href="https://drive.google.com" target="_blank" class="btn-cv">↓ Download CV</a>
+      <a href="resume/resume.html" class="btn-cv">↓ View Resume</a>
     </div>
   </div>
   <div class="hero-scroll">
@@ -584,8 +538,9 @@ footer{padding:28px 56px 56px;border-top:1px solid var(--border);display:flex;ju
       <div>
         <p class="section-label reveal">01 — About</p>
         <h2 class="section-heading reveal reveal-delay-1">Security<br>is my<br><em>craft.</em></h2>
-        <p class="about-text reveal reveal-delay-2">I'm a cybersecurity analyst at ECS Fin, supporting threat monitoring and security operations for production financial systems in a regulated client environment. Day-to-day I triage and investigate alerts across Wazuh SIEM/XDR, perform detection tuning, support incident response, and author SOPs and playbooks used across the team.</p>
-        <p class="about-text reveal reveal-delay-3">Outside work I run a hands-on homelab replicating real SOC workflows — and I build tools like Clawdbot and Velar to sharpen the engineering side.</p>
+        <p class="about-text reveal reveal-delay-2">I'm a cybersecurity analyst at ECS Fin, a SWIFT-certified Independent Assessment Provider, supporting threat monitoring and security operations for production financial systems in a regulated client environment. Day-to-day I triage and investigate alerts across Wazuh SIEM/XDR, perform detection tuning, support incident response, and conduct SWIFT Customer Security Controls Framework (CSCF) assessments for tier-1 banking clients.</p>
+        <p class="about-text reveal reveal-delay-3">Outside work I run a hands-on homelab replicating real SOC workflows — and I build tools like Clawdbot to sharpen the engineering side, alongside GRC and AI-risk assessment work.</p>
+        <p class="about-text reveal reveal-delay-4">I've also run an independent e-commerce business since 2013 — inventory, logistics, fraud exposure, the works. I was managing operational risk long before I had a job title for it, which is probably why GRC felt less like a pivot and more like finally naming what I'd already been doing.</p>
       </div>
       <div class="avatar-wrap reveal reveal-delay-2">
         <div class="avatar-frame"><span class="avatar-initials">KR</span></div>
@@ -606,21 +561,22 @@ footer{padding:28px 56px 56px;border-top:1px solid var(--border);display:flex;ju
   <div>
     <div class="skills-section-header reveal">
       <p class="section-label" style="margin-bottom:0;">Tools & Technologies</p>
-      <button class="skills-toggle" id="skills-toggle" onclick="toggleRadar()">Show Radar →</button>
+      <button class="skills-toggle" id="skills-toggle" onclick="toggleRadar()" aria-expanded="false" aria-controls="radar-wrap">Show Radar →</button>
     </div>
     <div class="skills-grid reveal reveal-delay-1" id="skills-grid">
-      <div class="skill-item"><span class="skill-dot"></span>Wazuh SIEM/XDR</div>
-      <div class="skill-item"><span class="skill-dot"></span>Alert Triage & Investigation</div>
-      <div class="skill-item"><span class="skill-dot"></span>Incident Response</div>
-      <div class="skill-item"><span class="skill-dot"></span>Detection Tuning</div>
-      <div class="skill-item"><span class="skill-dot"></span>Python / Bash</div>
-      <div class="skill-item"><span class="skill-dot"></span>Linux (Ubuntu 24.04)</div>
-      <div class="skill-item"><span class="skill-dot"></span>Nmap / Wireshark</div>
-      <div class="skill-item"><span class="skill-dot"></span>Site24x7</div>
-      <div class="skill-item"><span class="skill-dot"></span>TCP/IP · DNS · VLANs</div>
-      <div class="skill-item"><span class="skill-dot"></span>MITRE ATT&CK</div>
-      <div class="skill-item"><span class="skill-dot"></span>SOPs & Playbooks</div>
-      <div class="skill-item"><span class="skill-dot"></span>Docker / KVM</div>
+      <div class="skill-item"><span class="skill-dot" aria-hidden="true"></span>Wazuh SIEM/XDR</div>
+      <div class="skill-item"><span class="skill-dot" aria-hidden="true"></span>SWIFT CSCF Assessments</div>
+      <div class="skill-item"><span class="skill-dot" aria-hidden="true"></span>Alert Triage & Investigation</div>
+      <div class="skill-item"><span class="skill-dot" aria-hidden="true"></span>Incident Response</div>
+      <div class="skill-item"><span class="skill-dot" aria-hidden="true"></span>Detection Tuning</div>
+      <div class="skill-item"><span class="skill-dot" aria-hidden="true"></span>Python / Bash</div>
+      <div class="skill-item"><span class="skill-dot" aria-hidden="true"></span>Linux (Ubuntu 24.04)</div>
+      <div class="skill-item"><span class="skill-dot" aria-hidden="true"></span>Nmap / Wireshark</div>
+      <div class="skill-item"><span class="skill-dot" aria-hidden="true"></span>Site24x7</div>
+      <div class="skill-item"><span class="skill-dot" aria-hidden="true"></span>TCP/IP · DNS · VLANs</div>
+      <div class="skill-item"><span class="skill-dot" aria-hidden="true"></span>MITRE ATT&CK</div>
+      <div class="skill-item"><span class="skill-dot" aria-hidden="true"></span>SOPs & Playbooks</div>
+      <div class="skill-item"><span class="skill-dot" aria-hidden="true"></span>Docker / KVM</div>
     </div>
     <div class="radar-wrap" id="radar-wrap">
       <svg width="300" height="300" viewBox="0 0 300 300">
@@ -658,7 +614,7 @@ footer{padding:28px 56px 56px;border-top:1px solid var(--border);display:flex;ju
   <div class="diagram-wrap reveal reveal-delay-2">
     <div class="diagram-grid">
       <div class="diagram-node">
-        <div class="node-icon">🛡️</div>
+        <div class="node-icon" aria-hidden="true">🛡️</div>
         <div class="node-name">pfSense</div>
         <div class="node-ip">192.168.10.1</div>
         <div class="node-tags">
@@ -668,7 +624,7 @@ footer{padding:28px 56px 56px;border-top:1px solid var(--border);display:flex;ju
         </div>
       </div>
       <div class="diagram-node">
-        <div class="node-icon">🔍</div>
+        <div class="node-icon" aria-hidden="true">🔍</div>
         <div class="node-name">Wazuh SIEM</div>
         <div class="node-ip">192.168.20.5</div>
         <div class="node-tags">
@@ -678,7 +634,7 @@ footer{padding:28px 56px 56px;border-top:1px solid var(--border);display:flex;ju
         </div>
       </div>
       <div class="diagram-node">
-        <div class="node-icon">⚔️</div>
+        <div class="node-icon" aria-hidden="true">⚔️</div>
         <div class="node-name">Kali Linux</div>
         <div class="node-ip">192.168.30.12</div>
         <div class="node-tags">
@@ -688,7 +644,7 @@ footer{padding:28px 56px 56px;border-top:1px solid var(--border);display:flex;ju
         </div>
       </div>
       <div class="diagram-node">
-        <div class="node-icon">🖥️</div>
+        <div class="node-icon" aria-hidden="true">🖥️</div>
         <div class="node-name">Proxmox</div>
         <div class="node-ip">192.168.40.3</div>
         <div class="node-tags">
@@ -699,9 +655,9 @@ footer{padding:28px 56px 56px;border-top:1px solid var(--border);display:flex;ju
       </div>
     </div>
     <div class="diagram-legend">
-      <div class="legend-item"><div class="legend-dot" style="background:#3dff7a;"></div>Active Node</div>
-      <div class="legend-item"><div class="legend-dot" style="background:#ffaa00;"></div>Monitored</div>
-      <div class="legend-item"><div class="legend-dot" style="background:rgba(240,237,232,.3);"></div>Isolated</div>
+      <div class="legend-item"><div class="legend-dot" aria-hidden="true" style="background:#3dff7a;"></div>Active Node</div>
+      <div class="legend-item"><div class="legend-dot" aria-hidden="true" style="background:#ffaa00;"></div>Monitored</div>
+      <div class="legend-item"><div class="legend-dot" aria-hidden="true" style="background:rgba(240,237,232,.3);"></div>Isolated</div>
     </div>
   </div>
 </section>
@@ -756,133 +712,9 @@ footer{padding:28px 56px 56px;border-top:1px solid var(--border);display:flex;ju
   </div>
 </section>
 
-<!-- TRADING BOT FEATURED -->
-<section class="bot-section" id="bot">
-  <div class="section-glow"></div>
-  <p class="section-label reveal">04 — Featured Build</p>
-  <h2 class="section-heading reveal reveal-delay-1">Velar — AI<br><em>Trading System.</em></h2>
-
-  <div class="bot-inner">
-
-    <!-- LEFT: description -->
-    <div class="bot-left reveal">
-      <div class="bot-live-badge">
-        <div class="status-dot"></div>
-        Live System · Paper Trading Mode
-      </div>
-      <h3 class="bot-title">Full-Stack<br>Algo Trading <em>Engine</em></h3>
-      <p class="bot-desc">Velar is a complete AI-powered trading system — a FastAPI backend serving real-time data via WebSocket, a multi-tab futuristic dashboard (Chart.js, Orbitron UI), a Congressional trading tracker watching 535 members of Congress, a market sentiment gauge, ML algorithm panel, and a kill switch with a live-trading safety arm. Runs in Docker with one command.</p>
-      <p class="bot-desc" style="margin-top:-16px;">The engineering decisions here map directly to security work: hardened API endpoints, CORS policy, credential management for broker auth, safe defaults (paper mode), and a kill switch for emergency stop — the same risk-first mindset I bring to SOC automation.</p>
-      <div class="bot-stack">
-        <span class="bot-stack-tag">Python</span>
-        <span class="bot-stack-tag">FastAPI</span>
-        <span class="bot-stack-tag">WebSocket</span>
-        <span class="bot-stack-tag">Chart.js</span>
-        <span class="bot-stack-tag">Docker</span>
-        <span class="bot-stack-tag">Pandas / NumPy</span>
-        <span class="bot-stack-tag">SQLite</span>
-        <span class="bot-stack-tag">Slack Alerts</span>
-        <span class="bot-stack-tag">REST API</span>
-        <span class="bot-stack-tag">Nginx</span>
-      </div>
-      <div class="bot-links">
-        <a href="https://github.com/Kelv542" target="_blank" class="bot-link">View Source →</a>
-        <a href="https://github.com/Kelv542" target="_blank" class="bot-link secondary">Write-Up ↗</a>
-      </div>
-    </div>
-
-    <!-- RIGHT: Velar-style dashboard mockup -->
-    <div class="bot-right reveal reveal-delay-1">
-      <div class="bot-dashboard-bar">
-        <span class="bot-dashboard-title" style="font-family:'Courier New',monospace;letter-spacing:.18em;font-weight:700;">VELAR</span>
-        <div style="display:flex;gap:10px;align-items:center;">
-          <span style="font-size:.46rem;letter-spacing:3px;text-transform:uppercase;color:rgba(61,255,122,.4);">PAPER MODE</span>
-          <div class="bot-dashboard-status"><div class="status-dot"></div>BOT ACTIVE</div>
-        </div>
-      </div>
-
-      <!-- Stat row -->
-      <div class="bot-dashboard-body">
-        <div class="bot-stats-row">
-          <div class="bot-stat">
-            <div class="bot-stat-label">Daily P&L</div>
-            <div class="bot-stat-value up">+$2,847</div>
-          </div>
-          <div class="bot-stat">
-            <div class="bot-stat-label">Win Rate</div>
-            <div class="bot-stat-value">78.4%</div>
-          </div>
-          <div class="bot-stat">
-            <div class="bot-stat-label">ML Accuracy</div>
-            <div class="bot-stat-value">87.3%</div>
-          </div>
-        </div>
-
-        <!-- Tabs row -->
-        <div style="display:flex;gap:1px;background:var(--border);border:1px solid var(--border);margin-top:0;">
-          <div style="flex:1;padding:7px 10px;background:var(--green);text-align:center;font-size:.44rem;letter-spacing:2px;text-transform:uppercase;color:#050505;font-weight:500;">News</div>
-          <div style="flex:1;padding:7px 10px;background:var(--bg3);text-align:center;font-size:.44rem;letter-spacing:2px;text-transform:uppercase;color:var(--muted);">Congress</div>
-          <div style="flex:1;padding:7px 10px;background:var(--bg3);text-align:center;font-size:.44rem;letter-spacing:2px;text-transform:uppercase;color:var(--muted);">Sentiment</div>
-          <div style="flex:1;padding:7px 10px;background:var(--bg3);text-align:center;font-size:.44rem;letter-spacing:2px;text-transform:uppercase;color:var(--muted);">AI Insights</div>
-          <div style="flex:1;padding:7px 10px;background:var(--bg3);text-align:center;font-size:.44rem;letter-spacing:2px;text-transform:uppercase;color:var(--muted);">Performance</div>
-        </div>
-
-        <!-- Sparkline -->
-        <div class="bot-chart" style="min-height:110px;">
-          <svg viewBox="0 0 400 110" preserveAspectRatio="none" style="width:100%;height:100%;">
-            <defs>
-              <linearGradient id="chartGrad" x1="0" y1="0" x2="0" y2="1">
-                <stop offset="0%" stop-color="#3dff7a"/>
-                <stop offset="100%" stop-color="#3dff7a" stop-opacity="0"/>
-              </linearGradient>
-            </defs>
-            <line x1="0" y1="28" x2="400" y2="28" class="chart-grid-line"/>
-            <line x1="0" y1="56" x2="400" y2="56" class="chart-grid-line"/>
-            <line x1="0" y1="84" x2="400" y2="84" class="chart-grid-line"/>
-            <path class="chart-area" d="M0,90 L32,84 L60,78 L88,82 L115,68 L143,60 L170,65 L196,50 L222,43 L248,48 L272,36 L298,30 L324,22 L350,17 L376,12 L400,8 L400,110 L0,110 Z"/>
-            <path class="chart-line" d="M0,90 L32,84 L60,78 L88,82 L115,68 L143,60 L170,65 L196,50 L222,43 L248,48 L272,36 L298,30 L324,22 L350,17 L376,12 L400,8"/>
-            <circle cx="400" cy="8" r="3.5" class="chart-dot" style="filter:drop-shadow(0 0 4px #3dff7a);"/>
-          </svg>
-        </div>
-
-      </div>
-
-      <!-- Controls + activity -->
-      <div style="display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--border);border-top:1px solid var(--border);">
-        <!-- Bot controls -->
-        <div style="background:var(--bg2);padding:14px 16px;">
-          <div style="font-size:.46rem;letter-spacing:3px;text-transform:uppercase;color:var(--muted);margin-bottom:10px;">Bot Controls</div>
-          <div style="display:flex;flex-direction:column;gap:7px;">
-            <div style="display:flex;justify-content:space-between;align-items:center;">
-              <span style="font-size:.5rem;letter-spacing:1.5px;text-transform:uppercase;color:var(--white);">Start / Stop</span>
-              <div style="width:32px;height:16px;background:var(--green);border-radius:8px;position:relative;"><div style="position:absolute;right:2px;top:2px;width:12px;height:12px;background:#050505;border-radius:50%;"></div></div>
-            </div>
-            <div style="display:flex;justify-content:space-between;align-items:center;">
-              <span style="font-size:.5rem;letter-spacing:1.5px;text-transform:uppercase;color:var(--white);">Live Trading Arm</span>
-              <div style="width:32px;height:16px;background:var(--border);border-radius:8px;position:relative;border:1px solid rgba(240,237,232,.15);"><div style="position:absolute;left:2px;top:2px;width:10px;height:10px;background:var(--muted);border-radius:50%;"></div></div>
-            </div>
-            <div style="margin-top:4px;padding:6px 10px;background:#1a0505;border:1px solid rgba(255,68,68,.3);text-align:center;font-size:.46rem;letter-spacing:3px;text-transform:uppercase;color:#ff5555;">⚠ Kill Switch</div>
-          </div>
-        </div>
-        <!-- Activity log -->
-        <div style="background:var(--bg);padding:14px 16px;overflow:hidden;">
-          <div style="font-size:.46rem;letter-spacing:3px;text-transform:uppercase;color:var(--muted);margin-bottom:10px;">Recent Activity</div>
-          <div style="display:flex;flex-direction:column;gap:6px;">
-            <div class="bot-log-item"><span class="bot-log-time">09:31</span><span class="bot-log-action">BUY</span><span class="bot-log-ticker">NVDA</span><span class="bot-log-price">$891</span></div>
-            <div class="bot-log-item"><span class="bot-log-time">09:44</span><span class="bot-log-action">SELL</span><span class="bot-log-ticker">AAPL</span><span class="bot-log-price">$182</span></div>
-            <div class="bot-log-item"><span class="bot-log-time">10:02</span><span class="bot-log-action" style="color:#ff5555;">ALERT</span><span class="bot-log-ticker">TSLA</span><span style="font-size:.44rem;color:rgba(61,255,122,.5);margin-left:auto;">→ Slack</span></div>
-            <div class="bot-log-item"><span class="bot-log-time">10:17</span><span class="bot-log-action">BUY</span><span class="bot-log-ticker">SPY</span><span class="bot-log-price">$524</span></div>
-          </div>
-        </div>
-      </div>
-
-    </div>
-  </div>
-</section>
-
 <!-- PROJECTS -->
 <section class="projects-section" id="projects">
-  <p class="section-label reveal">05 — Selected Work</p>
+  <p class="section-label reveal">04 — Selected Work</p>
   <h2 class="section-heading reveal reveal-delay-1">What I've<br><em>Built.</em></h2>
   <div class="projects-grid">
     <div class="project-card reveal">
@@ -890,28 +722,50 @@ footer{padding:28px 56px 56px;border-top:1px solid var(--border);display:flex;ju
       <div class="project-tags"><span class="project-tag green">SIEM</span><span class="project-tag">Wazuh</span><span class="project-tag">Tines</span><span class="project-tag">Clawdbot</span><span class="project-tag">Slack API</span></div>
       <h3 class="project-title">Wazuh & Tines<br>SOAR Automation</h3>
       <p class="project-desc">End-to-end SOC pipeline — Wazuh detects and forwards alerts as JSON payloads to Tines, which parses fields and triggers automated responses: host isolation, ticket creation, and real-time Slack notifications via <strong style="color:var(--green);font-weight:400;">Clawdbot</strong>, a custom Slack bot I built to deliver formatted alert cards to my SOC channel. Reduced MTTR from hours to seconds.</p>
-      <div class="project-links"><a href="https://github.com/Kelv542" target="_blank" class="project-link">Write-Up →</a><a href="https://github.com/Kelv542" target="_blank" class="project-link secondary">GitHub ↗</a></div>
+      <div class="project-links"><a href="docs/wazuh-tines-soar-automation.html" class="project-link">Write-Up →</a><a href="https://github.com/Kelv542" target="_blank" class="project-link secondary">GitHub ↗</a></div>
     </div>
     <div class="project-card reveal reveal-delay-1">
       <div class="project-num">Project 02</div>
       <div class="project-tags"><span class="project-tag green">Networking</span><span class="project-tag">pfSense</span><span class="project-tag">VLANs</span><span class="project-tag">Proxmox</span></div>
       <h3 class="project-title">Homelab Network<br>Architecture</h3>
       <p class="project-desc">Segmented homelab with 6 VLANs, pfSense firewall with IDS/IPS, Proxmox hypervisor, and a dedicated attack network — simulating enterprise-grade infrastructure for realistic red/blue team exercises.</p>
-      <div class="project-links"><a href="https://github.com/Kelv542" target="_blank" class="project-link">Diagram →</a><a href="https://github.com/Kelv542" target="_blank" class="project-link secondary">GitHub ↗</a></div>
+      <div class="project-links"><a href="docs/homelab-network-architecture.html" class="project-link">Diagram →</a><a href="https://github.com/Kelv542" target="_blank" class="project-link secondary">GitHub ↗</a></div>
     </div>
     <div class="project-card reveal reveal-delay-2">
       <div class="project-num">Project 03</div>
       <div class="project-tags"><span class="project-tag green">Pentesting</span><span class="project-tag">Burp Suite</span><span class="project-tag">OWASP Top 10</span><span class="project-tag">Windows Tablet</span></div>
       <h3 class="project-title">Web App Pentest<br>Report</h3>
       <p class="project-desc">Full-scope web application pentest documenting 12 vulnerabilities across the OWASP Top 10. Conducted assessments running Burp Suite on a Windows tablet — demonstrating toolset adaptability across hardware. Delivered exploitation PoCs, CVSS ratings, and remediation guidance.</p>
-      <div class="project-links"><a href="https://github.com/Kelv542" target="_blank" class="project-link">Full Report →</a><a href="https://github.com/Kelv542" target="_blank" class="project-link secondary">GitHub ↗</a></div>
+      <div class="project-links"><a href="docs/web-app-pentest-report.html" class="project-link">Full Report →</a><a href="https://github.com/Kelv542" target="_blank" class="project-link secondary">GitHub ↗</a></div>
     </div>
     <div class="project-card reveal reveal-delay-3">
       <div class="project-num">Project 04</div>
       <div class="project-tags"><span class="project-tag green">Active Directory</span><span class="project-tag">BloodHound</span><span class="project-tag">Splunk</span><span class="project-tag">Mimikatz</span></div>
       <h3 class="project-title">Active Directory<br>Attack & Defend</h3>
       <p class="project-desc">Simulated full AD environment — ran Kerberoasting, Pass-the-Hash, and BloodHound path discovery offensively, then tuned Splunk detection rules and hardened GPOs on the defensive side.</p>
-      <div class="project-links"><a href="https://github.com/Kelv542" target="_blank" class="project-link">Write-Up →</a><a href="https://github.com/Kelv542" target="_blank" class="project-link secondary">GitHub ↗</a></div>
+      <div class="project-links"><a href="docs/ad-attack-and-defend.html" class="project-link">Write-Up →</a><a href="https://github.com/Kelv542" target="_blank" class="project-link secondary">GitHub ↗</a></div>
+    </div>
+  </div>
+</section>
+
+<!-- GRC & AI RISK -->
+<section class="projects-section" id="grc">
+  <p class="section-label reveal">05 — GRC & AI Risk</p>
+  <h2 class="section-heading reveal reveal-delay-1">Governance,<br><em>Risk & AI.</em></h2>
+  <div class="projects-grid">
+    <div class="project-card reveal">
+      <div class="project-num">Framework 01</div>
+      <div class="project-tags"><span class="project-tag green">GRC</span><span class="project-tag">NIST CSF 2.0</span><span class="project-tag">SWIFT CSCF</span><span class="project-tag">ISO 27001</span></div>
+      <h3 class="project-title">SWIFT CSCF → NIST CSF<br>Crosswalk</h3>
+      <p class="project-desc">Mapping all 32 SWIFT CSCF v2027 controls against NIST CSF 2.0's six functions — Govern, Identify, Protect, Detect, Respond, Recover — verified directly against the official CSCF v2027 text, not third-party summaries, to translate tier-1 banking assessment methodology into the framework language used in SOC 2 and ISO 27001 engagements.</p>
+      <div class="project-links"><a href="docs/swift-cscf-nist-csf-crosswalk.html" class="project-link">Read →</a><a href="docs/SWIFT_CSCF_to_NIST_CSF_Crosswalk.docx" target="_blank" class="project-link secondary">.docx</a></div>
+    </div>
+    <div class="project-card reveal reveal-delay-1">
+      <div class="project-num">Framework 02</div>
+      <div class="project-tags"><span class="project-tag green">AI Governance</span><span class="project-tag">NIST AI RMF</span><span class="project-tag">RAG</span><span class="project-tag">Model Risk</span></div>
+      <h3 class="project-title">AI RMF Self-Assessment —<br>Azure RAG Pipeline</h3>
+      <p class="project-desc">Applying NIST's AI Risk Management Framework (Govern / Map / Measure / Manage) plus all 12 NIST AI 600-1 generative-AI risk categories to my own Azure RAG pipeline — evaluating data governance, confabulation risk, and adversarial exposure in a system I designed, built, and now assess. Includes a live model-misuse case study drawn from a production Wazuh-to-LLM alert triage agent.</p>
+      <div class="project-links"><a href="docs/ai-rmf-rag-assessment.html" class="project-link">Read →</a><a href="docs/NIST_AI_RMF_Self_Assessment_RAG_Pipeline.docx" target="_blank" class="project-link secondary">.docx</a></div>
     </div>
   </div>
 </section>
@@ -968,90 +822,81 @@ footer{padding:28px 56px 56px;border-top:1px solid var(--border);display:flex;ju
   <p class="section-label reveal">07 — Writing</p>
   <h2 class="section-heading reveal reveal-delay-1">Writeups &<br><em>Notes.</em></h2>
   <div class="blog-grid">
-    <div class="blog-card reveal" style="cursor:default;opacity:.7;">
-      <div class="blog-date" style="display:flex;align-items:center;gap:8px;">
-        <span style="display:inline-block;width:5px;height:5px;border-radius:50%;background:var(--green);animation:pulse 1.5s infinite;flex-shrink:0;"></span>
-        Coming Soon
-      </div>
-      <div class="blog-title">How I Built a $0 SOC in My Bedroom</div>
-      <p class="blog-excerpt">A walkthrough of my homelab architecture — from bare metal to a fully segmented network with SIEM, IDS/IPS, and automated incident response. Everything I wish someone had told me starting out.</p>
-      <span class="blog-tag">Homelab</span>
+    <a href="docs/swift-cscf-nist-csf-crosswalk.html" class="blog-card reveal">
+      <div class="blog-date">Aug 2026 · Read</div>
+      <div class="blog-title">SWIFT CSCF → NIST CSF: Why Framework Fluency Beats Memorization</div>
+      <p class="blog-excerpt">Mapping all 32 SWIFT CSCF v2027 controls against NIST CSF 2.0's six functions — verified against the official framework text, not third-party summaries — with a close look at where the two frameworks converge and where CSCF's coverage genuinely runs thin.</p>
+      <span class="blog-tag">GRC</span>
+    </a>
+    <a href="docs/ai-rmf-rag-assessment.html" class="blog-card reveal reveal-delay-1">
+      <div class="blog-date">Aug 2026 · Read</div>
+      <div class="blog-title">What NIST AI RMF Looks Like From the Builder's Seat</div>
+      <p class="blog-excerpt">A governance self-assessment of my own Azure RAG pipeline — applying Govern/Map/Measure/Manage and all 12 NIST AI 600-1 generative-AI risk categories mid-build, not after launch, including the gaps I found in my own work.</p>
+      <span class="blog-tag">AI Governance</span>
+    </a>
+    <a href="#grc" class="blog-card reveal reveal-delay-2">
+      <div class="blog-date">Ongoing · On this site</div>
+      <div class="blog-title">Why My AI Alert Triage Agent Doesn't Get to Close Tickets</div>
+      <p class="blog-excerpt">The Wazuh-to-LLM triage agent I built enriches and reasons about alerts — but every output is a recommendation, never an action. A short case study in designing human-in-the-loop controls before a compliance review forces the question.</p>
+      <span class="blog-tag">Model Risk</span>
+    </a>
+  </div>
+</section>
+
+<!-- EDUCATION -->
+<section class="certs-section" id="education">
+  <p class="section-label reveal">08 — Education</p>
+  <h2 class="section-heading reveal reveal-delay-1">Academic<br><em>Foundation.</em></h2>
+  <div class="certs-row" style="grid-template-columns:repeat(2,1fr);">
+    <div class="cert-card reveal">
+      <div class="cert-icon" aria-hidden="true">🎓</div>
+      <div class="cert-name">M.S. Cybersecurity</div>
+      <div class="cert-issuer">Georgia Institute of Technology · Information Security Track (OMS)</div>
+      <span class="cert-badge progress">Starts September 2026</span>
     </div>
-    <div class="blog-card reveal reveal-delay-1" style="cursor:default;opacity:.7;">
-      <div class="blog-date" style="display:flex;align-items:center;gap:8px;">
-        <span style="display:inline-block;width:5px;height:5px;border-radius:50%;background:var(--green);animation:pulse 1.5s infinite;flex-shrink:0;"></span>
-        Coming Soon
-      </div>
-      <div class="blog-title">Kerberoasting from Scratch: Attack to Detection</div>
-      <p class="blog-excerpt">Step-by-step offensive walkthrough of Kerberoasting in a lab AD environment — then flipping to write Splunk detection rules that catch it reliably without alert fatigue.</p>
-      <span class="blog-tag">Active Directory</span>
-    </div>
-    <div class="blog-card reveal reveal-delay-2" style="cursor:default;opacity:.7;">
-      <div class="blog-date" style="display:flex;align-items:center;gap:8px;">
-        <span style="display:inline-block;width:5px;height:5px;border-radius:50%;background:var(--green);animation:pulse 1.5s infinite;flex-shrink:0;"></span>
-        Coming Soon
-      </div>
-      <div class="blog-title">Automating Alert Triage with Tines + Clawdbot</div>
-      <p class="blog-excerpt">How I connected Wazuh alerts to Tines workflows that auto-classify severity, enrich with threat intel, and push formatted cards to Slack via Clawdbot — all without human intervention.</p>
-      <span class="blog-tag">SOAR</span>
+    <div class="cert-card reveal reveal-delay-1">
+      <div class="cert-icon" aria-hidden="true">🎓</div>
+      <div class="cert-name">B.S. Business Analytics & IT</div>
+      <div class="cert-issuer">Rutgers Business School</div>
+      <span class="cert-badge active">Completed</span>
     </div>
   </div>
 </section>
 
 <!-- CERTS -->
 <section class="certs-section" id="certs">
-  <p class="section-label reveal">08 — Credentials</p>
+  <p class="section-label reveal">09 — Credentials</p>
   <h2 class="section-heading reveal reveal-delay-1">Certifi<em>cations.</em></h2>
   <div class="certs-row">
     <div class="cert-card reveal">
-      <div class="cert-icon">🎯</div>
+      <div class="cert-icon" aria-hidden="true">🎯</div>
       <div class="cert-name">Google Cybersecurity</div>
       <div class="cert-issuer">Google · Coursera</div>
       <span class="cert-badge active">Active</span>
     </div>
     <div class="cert-card reveal reveal-delay-1">
-      <div class="cert-icon">🏆</div>
+      <div class="cert-icon" aria-hidden="true">🏆</div>
       <div class="cert-name">CompTIA Security+</div>
       <div class="cert-issuer">CompTIA</div>
       <span class="cert-badge active">Active</span>
     </div>
     <div class="cert-card reveal reveal-delay-2">
-      <div class="cert-icon">🌐</div>
+      <div class="cert-icon" aria-hidden="true">🌐</div>
       <div class="cert-name">CCNA</div>
       <div class="cert-issuer">Cisco</div>
       <span class="cert-badge active">Active</span>
     </div>
     <div class="cert-card reveal reveal-delay-3">
-      <div class="cert-icon">🔐</div>
+      <div class="cert-icon" aria-hidden="true">🔐</div>
       <div class="cert-name">CISM</div>
       <div class="cert-issuer">ISACA · Certified Information Security Manager</div>
       <span class="cert-badge progress">In Progress</span>
     </div>
     <div class="cert-card reveal reveal-delay-4">
-      <div class="cert-icon">📋</div>
-      <div class="cert-name">CSP Assessors Director</div>
-      <div class="cert-issuer">Certified Security Professional</div>
-      <span class="cert-badge" style="background:rgba(240,237,232,.03);color:var(--muted2);border:1px solid var(--border);">Planned</span>
-    </div>
-  </div>
-</section>
-
-<!-- TESTIMONIALS -->
-<section class="testimonials-section" id="testimonials">
-  <p class="section-label reveal">09 — Testimonials</p>
-  <h2 class="section-heading reveal reveal-delay-1">What People<br><em>Say.</em></h2>
-  <div class="testimonials-grid">
-    <div class="testimonial-card reveal" style="display:flex;flex-direction:column;justify-content:center;align-items:center;gap:14px;min-height:200px;">
-      <div style="width:40px;height:1px;background:rgba(61,255,122,.25);"></div>
-      <p style="font-size:.55rem;letter-spacing:4px;text-transform:uppercase;color:var(--green);text-align:center;">Coming Soon</p>
-      <p style="font-family:var(--font-serif);font-style:italic;font-size:.98rem;font-weight:300;color:var(--muted);text-align:center;max-width:340px;line-height:1.75;">A quote from a professor, instructor, or colleague will appear here.</p>
-      <div style="width:40px;height:1px;background:rgba(61,255,122,.25);"></div>
-    </div>
-    <div class="testimonial-card reveal reveal-delay-1" style="display:flex;flex-direction:column;justify-content:center;align-items:center;gap:14px;min-height:200px;">
-      <div style="width:40px;height:1px;background:rgba(61,255,122,.25);"></div>
-      <p style="font-size:.55rem;letter-spacing:4px;text-transform:uppercase;color:var(--green);text-align:center;">Coming Soon</p>
-      <p style="font-family:var(--font-serif);font-style:italic;font-size:.98rem;font-weight:300;color:var(--muted);text-align:center;max-width:340px;line-height:1.75;">A quote from a CTF teammate, lab partner, or peer will appear here.</p>
-      <div style="width:40px;height:1px;background:rgba(61,255,122,.25);"></div>
+      <div class="cert-icon" aria-hidden="true">📋</div>
+      <div class="cert-name">SWIFT CSP Assessor</div>
+      <div class="cert-issuer">SWIFT · Customer Security Programme</div>
+      <span class="cert-badge progress">In Progress</span>
     </div>
   </div>
 </section>
@@ -1062,18 +907,18 @@ footer{padding:28px 56px 56px;border-top:1px solid var(--border);display:flex;ju
   <div>
     <p class="section-label reveal">10 — Contact</p>
     <h2 class="contact-heading reveal reveal-delay-1">Let's<br><em>Work</em><br><span class="outline">Together.</span></h2>
-    <p class="contact-sub reveal reveal-delay-2">Currently working as a Cybersecurity Analyst at ECS Fin. Open to conversations about senior SOC, detection engineering, and security consulting roles.</p>
+    <p class="contact-sub reveal reveal-delay-2">Currently working as a Cybersecurity Analyst at ECS Fin. Open to conversations about GRC, AI risk governance, and cyber risk assessment roles — especially ones that use SWIFT CSCF experience as a way into broader framework work.</p>
     <div class="contact-socials reveal reveal-delay-3">
       <a href="/cdn-cgi/l/email-protection#18737d746e2d2c2a587f75797174367b7775" class="social-link">Email</a>
       <a href="https://www.linkedin.com/in/kelvinrose" target="_blank" class="social-link">LinkedIn</a>
       <a href="https://github.com/Kelv542" target="_blank" class="social-link">GitHub</a>
-      <a href="https://drive.google.com" target="_blank" class="social-link">Resume PDF</a>
+      <a href="resume/resume.html" class="social-link">Resume</a>
     </div>
   </div>
   <form class="contact-form reveal reveal-delay-2" action="https://formspree.io/f/xwvnapdv" method="POST" onsubmit="handleSubmit(event)">
-    <div class="form-group"><label>Name</label><input type="text" name="name" placeholder="Your name" required></div>
-    <div class="form-group"><label>Email</label><input type="email" name="email" placeholder="your@email.com" required></div>
-    <div class="form-group"><label>Message</label><textarea name="message" placeholder="Tell me about the opportunity..." required></textarea></div>
+    <div class="form-group"><label for="contact-name">Name</label><input id="contact-name" type="text" name="name" placeholder="Your name" required></div>
+    <div class="form-group"><label for="contact-email">Email</label><input id="contact-email" type="email" name="email" placeholder="your@email.com" required></div>
+    <div class="form-group"><label for="contact-message">Message</label><textarea id="contact-message" name="message" placeholder="Tell me about the opportunity..." required></textarea></div>
     <button type="submit" class="form-submit">Send →</button>
   </form>
 </section>
@@ -1112,7 +957,7 @@ const threats=[
   {sev:'high',msg:'HIGH: Kerberoasting detected — SPN request spike on domain controller'},
   {sev:'med', msg:'MEDIUM: Lateral movement — Pass-the-Hash attempt from 192.168.20.14'},
   {sev:'low', msg:'INFO: Tines playbook executed — alert auto-triaged, Clawdbot notified SOC'},
-  {sev:'low', msg:'INFO: Velar trading bot — stop-loss triggered on TSLA, Slack alert dispatched'},
+  {sev:'low', msg:'INFO: AI RMF self-assessment logged — RAG pipeline Phase 2 indexing in progress'},
   {sev:'high',msg:'CRITICAL: BloodHound path detected — shortest path to Domain Admin (3 hops)'},
 ];
 const inner=document.getElementById('ticker-inner');
@@ -1237,8 +1082,8 @@ setTimeout(()=>{
 
 // ══ MOBILE MENU ══
 let menuOpen=false;
-function toggleMobileMenu(){menuOpen=!menuOpen;document.getElementById('hamburger').classList.toggle('open',menuOpen);document.getElementById('mobile-menu').classList.toggle('open',menuOpen);document.body.style.overflow=menuOpen?'hidden':'';}
-function closeMobileMenu(){menuOpen=false;document.getElementById('hamburger').classList.remove('open');document.getElementById('mobile-menu').classList.remove('open');document.body.style.overflow='';}
+function toggleMobileMenu(){menuOpen=!menuOpen;const h=document.getElementById('hamburger'),m=document.getElementById('mobile-menu');h.classList.toggle('open',menuOpen);m.classList.toggle('open',menuOpen);h.setAttribute('aria-expanded',menuOpen);h.setAttribute('aria-label',menuOpen?'Close navigation menu':'Open navigation menu');document.body.style.overflow=menuOpen?'hidden':'';if(menuOpen){const first=m.querySelector('a');if(first)setTimeout(()=>first.focus(),80);}else{h.focus();}}
+function closeMobileMenu(){menuOpen=false;const h=document.getElementById('hamburger');h.classList.remove('open');document.getElementById('mobile-menu').classList.remove('open');h.setAttribute('aria-expanded','false');h.setAttribute('aria-label','Open navigation menu');document.body.style.overflow='';h.focus();}
 
 // ══ RADAR ══
 let radarVisible=false;
@@ -1275,9 +1120,9 @@ const cmds={
     {t:'white',v:'Name    : Kelvin Rose'},
     {t:'white',v:'Email   : kelv542@gmail.com'},
     {t:'white',v:'Role    : Cybersecurity Analyst @ ECS Fin'},
-    {t:'white',v:'Focus   : SIEM/XDR · SOC Ops · Threat Detection'},
+    {t:'white',v:'Focus   : SWIFT CSCF · GRC & AI Risk · Detection Engineering'},
     {t:'white',v:'Degree  : B.S. Business Analytics & IT · Rutgers 3.7'},
-    {t:'muted',v:'Status  : Employed · Open to Senior Opportunities 🟢'},
+    {t:'muted',v:'Status  : Employed · Open to GRC & AI Risk Roles 🟢'},
   ],
   'ls projects':()=>[
     {t:'green',v:'total 4'},
@@ -1387,8 +1232,9 @@ const cmds={
   clear:()=>{document.getElementById('terminal-output').innerHTML='';return[];}
 };
 
-function openTerminal(){document.getElementById('terminal-overlay').classList.add('open');document.body.style.overflow='hidden';setTimeout(()=>document.getElementById('terminal-input').focus(),80);}
-function closeTerminal(){document.getElementById('terminal-overlay').classList.remove('open');document.body.style.overflow='';}
+let terminalTrigger=null;
+function openTerminal(){terminalTrigger=document.activeElement;document.getElementById('terminal-overlay').classList.add('open');document.body.style.overflow='hidden';setTimeout(()=>document.getElementById('terminal-input').focus(),80);}
+function closeTerminal(){document.getElementById('terminal-overlay').classList.remove('open');document.body.style.overflow='';if(terminalTrigger&&terminalTrigger.focus)terminalTrigger.focus();else document.body.focus();}
 
 document.getElementById('terminal-input').addEventListener('keydown',e=>{
   if(e.key!=='Enter')return;
